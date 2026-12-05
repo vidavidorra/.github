@@ -1,3 +1,9 @@
+## [9.0.1](https://github.com/vidavidorra/.github/compare/v9.0.0...v9.0.1) (2026-12-05)
+
+### Bug Fixes
+
+- **deps:** update actions/setup-node action to v7.2.0 ([08401ed](https://github.com/vidavidorra/.github/commit/08401ed961f883e7f1493fbe906d9d02a79f15e2))
+
 ## [9.0.0](https://github.com/vidavidorra/.github/compare/v8.1.31...v9.0.0) (2026-11-23)
 
 ### ⚠ BREAKING CHANGES
