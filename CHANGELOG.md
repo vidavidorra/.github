@@ -1,3 +1,9 @@
+## [9.0.2](https://github.com/vidavidorra/.github/compare/v9.0.1...v9.0.2) (2026-12-22)
+
+### Bug Fixes
+
+- **deps:** update actions/create-github-app-token action to v3.5.0 ([7991a62](https://github.com/vidavidorra/.github/commit/7991a626e58fda4a1e7a7e3e7771dbafc2feef51))
+
 ## [9.0.1](https://github.com/vidavidorra/.github/compare/v9.0.0...v9.0.1) (2026-12-05)
 
 ### Bug Fixes
