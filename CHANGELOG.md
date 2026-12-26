@@ -1,3 +1,9 @@
+## [9.0.3](https://github.com/vidavidorra/.github/compare/v9.0.2...v9.0.3) (2026-12-26)
+
+### Bug Fixes
+
+- **deps:** update codecov/codecov-action action to v7.2.0 ([6abc231](https://github.com/vidavidorra/.github/commit/6abc2312f24451e3243300138786c1b09250ca47))
+
 ## [9.0.2](https://github.com/vidavidorra/.github/compare/v9.0.1...v9.0.2) (2026-12-22)
 
 ### Bug Fixes
